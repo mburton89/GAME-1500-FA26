@@ -996,8 +996,8 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_Sprite: {fileID: 2714997394163681936, guid: 4659338e8eb1d1346b093223e1410e00, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_FlipX: 0
+  m_Color: {r: 0.85660374, g: 0.40567455, b: 0.40567455, a: 1}
+  m_FlipX: 1
   m_FlipY: 0
   m_DrawMode: 0
   m_Size: {x: 0.76, y: 0.56}
@@ -1465,7 +1465,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7ff0f656474668146b7df1bed0f2ee87, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PipeSpawnManager
-  maxSecondsPassed: 1.5
+  maxSecondsPassed: 0.5
   pipesPrefab: {fileID: 8786472330700390428, guid: 8c3db760aa3a59d40ad3800c63859782, type: 3}
   maxRandY: 1
 --- !u!4 &1699652224
@@ -1892,6 +1892,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 5748715077505903372, guid: 8c3db760aa3a59d40ad3800c63859782, type: 3}
+      propertyPath: movementSpeed
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 7373325966585526535, guid: 8c3db760aa3a59d40ad3800c63859782, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7373325966585526535, guid: 8c3db760aa3a59d40ad3800c63859782, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
