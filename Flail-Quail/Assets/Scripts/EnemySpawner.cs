@@ -1,9 +1,9 @@
-using JetBrains.Annotations;
 using UnityEngine;
 
 public class EnemySpawner : MonoBehaviour
 {
     public GameObject pizzaEnemy;
+    public GameObject circlePathEnemy;
     public float spawnTimer;
     public float timeBetweenSpawns;
 
@@ -28,7 +28,18 @@ public class EnemySpawner : MonoBehaviour
     void SpawnEnemy()
     {
         float randomHeight = Random.Range(-5f, 5f);
-        GameObject enemy = Instantiate(pizzaEnemy);
-        enemy.transform.position = new Vector2(transform.position.x, randomHeight);
+        float randomEnemySelector = Random.Range(0, 1f);
+        if (randomEnemySelector <= .5f)
+        {
+            GameObject enemy = Instantiate(pizzaEnemy);
+            Debug.Log(randomHeight);
+            enemy.transform.position = new Vector2(transform.position.x, randomHeight);
+        }
+        else
+        {
+            GameObject enemy = Instantiate(circlePathEnemy);
+            Debug.Log(randomHeight);
+            enemy.transform.position = new Vector2(transform.position.x, randomHeight);
+        }
     }
 }

@@ -45,5 +45,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemySpawner
   pizzaEnemy: {fileID: 2091529100917486359, guid: 74f894fbcd84f0d40afa6807dbce284d, type: 3}
+  circlePathEnemy: {fileID: 5965439271751717706, guid: 8851fddc5f52a3a4d8e32980c8cacf93, type: 3}
   spawnTimer: 0
   timeBetweenSpawns: 2

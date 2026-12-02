@@ -1,0 +1,28 @@
+using UnityEngine;
+using static UnityEngine.GraphicsBuffer;
+
+public class CirclePathEnemy : MonoBehaviour
+{
+    public int health = 1;
+    public float speed = 5;
+    public float rotationSpeed = 50;
+
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
+
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        Movement();
+    }
+
+    void Movement()
+    {
+        transform.position = new Vector2(transform.position.x - (speed * Time.deltaTime), transform.position.y);
+
+        transform.RotateAround(transform.position, Vector3.forward, rotationSpeed * Time.deltaTime);
+    }
+}

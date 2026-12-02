@@ -3,7 +3,6 @@ using UnityEngine;
 public class PizzaEnemy : MonoBehaviour
 {
     public int health = 1;
-    public Rigidbody2D rb;
     public float speed = 5;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -16,10 +15,11 @@ public class PizzaEnemy : MonoBehaviour
     void Update()
     {
         Movement();
+        speed += Time.deltaTime;
     }
 
     void Movement()
     {
-        rb.linearVelocityX = -speed;
+        transform.position = new Vector2(transform.position.x - (speed * Time.deltaTime), transform.position.y);
     }
 }
