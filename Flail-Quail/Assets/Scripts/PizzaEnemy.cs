@@ -15,7 +15,11 @@ public class PizzaEnemy : MonoBehaviour
     void Update()
     {
         Movement();
-        speed += Time.deltaTime;
+
+        if(health <= 0)
+        {
+            Destroy(this);
+        }
     }
 
     void Movement()

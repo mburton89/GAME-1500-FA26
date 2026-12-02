@@ -17,6 +17,11 @@ public class CirclePathEnemy : MonoBehaviour
     void Update()
     {
         Movement();
+
+        if (health <= 0)
+        {
+            Destroy(this);
+        }
     }
 
     void Movement()
