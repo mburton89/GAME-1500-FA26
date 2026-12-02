@@ -1,0 +1,43 @@
+using UnityEngine;
+
+public class BreadSpawner : MonoBehaviour
+{
+    float secondsPassed;
+    public float maxSecondsPassed;
+    public float jumpVelocity;
+    public GameObject breadPrefab;
+    Rigidbody2D rigidBody2D;
+    public bool active;
+
+    private void Awake()
+    {
+        rigidBody2D = GetComponent<Rigidbody2D>();
+
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        secondsPassed += Time.deltaTime;
+        if (Input.GetMouseButtonDown(0))
+        {
+            Jump();
+        }
+        if (Input.GetMouseButtonDown(1) && active == true && secondsPassed >= maxSecondsPassed)
+        {
+            spawnCattail();
+        }
+    }
+
+    void spawnCattail()
+    {
+        GameObject newBread = Instantiate(breadPrefab);
+        newBread.transform.position = transform.position;
+        Destroy(newBread, 5);
+    }
+
+    void Jump()
+    {
+        rigidBody2D.linearVelocity = Vector2.up * jumpVelocity;
+    }
+}
