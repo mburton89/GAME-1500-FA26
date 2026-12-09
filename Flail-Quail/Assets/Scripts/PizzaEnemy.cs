@@ -18,12 +18,21 @@ public class PizzaEnemy : MonoBehaviour
 
         if(health <= 0)
         {
-            Destroy(this);
+            Destroy(gameObject);
         }
     }
 
     void Movement()
     {
         transform.position = new Vector2(transform.position.x - (speed * Time.deltaTime), transform.position.y);
+    }
+
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.CompareTag("Bullet"))
+        {
+            health -= 1;
+            Destroy(collision.gameObject);
+        }
     }
 }

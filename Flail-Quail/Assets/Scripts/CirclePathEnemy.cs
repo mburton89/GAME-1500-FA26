@@ -20,7 +20,7 @@ public class CirclePathEnemy : MonoBehaviour
 
         if (health <= 0)
         {
-            Destroy(this);
+            Destroy(gameObject);
         }
     }
 
