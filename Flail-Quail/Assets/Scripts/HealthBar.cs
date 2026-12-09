@@ -41,7 +41,7 @@ public class HealthBar : MonoBehaviour
         {
             healthIndictor.color = fullHeatlh;
         }
-        else if (healthPercentage >=.33f)
+        else if (healthPercentage >= .33f)
         {
             healthIndictor.color = midHeatlh;
         }

@@ -10,6 +10,11 @@ public class Bird : MonoBehaviour
     public GameObject EggPrefab;
     Rigidbody2D rigidBody2D;
 
+    public int playerTotalHeatlh;
+
+    public HealthBar playerHealthBar;
+
+    public int TotalHeatlh;
     public TMP_Text numBullet;
     int CurrentAmmo = 100;
     int MaxAmmo = 100; //might not have this
@@ -49,7 +54,16 @@ public class Bird : MonoBehaviour
         {
             numBullet.text = "Ammo: " + CurrentAmmo;
         }
+        if (Input.GetKeyDown(KeyCode.Alpha1))
+        {
+            HandleTakingDamage(1);
+        }
+        else if (Input.GetKeyDown(KeyCode.Alpha2))
+        {
+            HandleTakingDamage(2);
+        }
     }
+
 
     //ADDS AMMO
     public void AddAmmo(int amount)
@@ -73,9 +87,21 @@ public class Bird : MonoBehaviour
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
-        Lose();
+        HandleTakingDamage(1);
     }
 
+    public void HandleTakingDamage(int DamageToTake)
+    {
+        playerTotalHeatlh -= DamageToTake;
+        Debug.Log("health " + playerTotalHeatlh);
+        if (playerTotalHeatlh <= 0)
+        {
+            Lose();
+        }
+
+        playerHealthBar.TakeDamage(DamageToTake);
+
+    }
 
     void Jump()
     {
@@ -88,13 +114,18 @@ public class Bird : MonoBehaviour
     {
         hurtSound.Play();
         GameManager.Instance.GameOver();
+
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
         if (collision.gameObject.CompareTag("Enemy"))
         {
-            Lose();
+           HandleTakingDamage(1);   
         }
     }
+
+
+
+
 }
