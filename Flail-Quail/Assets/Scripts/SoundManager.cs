@@ -27,6 +27,7 @@ public class SoundManager : MonoBehaviour
     public AudioSource pizzaJoeBanter;
     public AudioSource enemyDie;
     public AudioSource enemySpawn;
+    public AudioSource pizzaJoeNarration;
     private void Awake()
     {
         instance = this;
