@@ -32,7 +32,7 @@ public class Bird : MonoBehaviour
         }
 
         //only shoot if i have at least 1 bullet
-        if (Input.GetMouseButtonDown(1) && CurrentAmmo > 0)
+        if ((Input.GetMouseButtonDown(1) || Input.GetKeyDown(KeyCode.Space)) && CurrentAmmo > 0)
         {
             spawnEgg();
             CurrentAmmo--;
