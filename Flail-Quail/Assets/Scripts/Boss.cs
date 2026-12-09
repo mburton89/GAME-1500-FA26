@@ -4,6 +4,8 @@ public class Boss : MonoBehaviour
 {
     public int TotalHeatlh;
 
+    public HealthBar bossHealthBar;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -15,15 +17,15 @@ public class Boss : MonoBehaviour
     {
         if (Input.GetKeyDown(KeyCode.Alpha1))
         {
-            TakeDamage(1);
+            HandleTakingDamage(1);
         }
         else if (Input.GetKeyDown(KeyCode.Alpha2))
         {
-            TakeDamage(2);
+            HandleTakingDamage(2);
         }
     }
 
-    public void TakeDamage(int DamageToTake)
+    public void HandleTakingDamage(int DamageToTake)
     {
         TotalHeatlh -= DamageToTake;
         Debug.Log("health " + TotalHeatlh);
@@ -32,5 +34,8 @@ public class Boss : MonoBehaviour
             Debug.Log("Boss Dead");
             Destroy(gameObject);
         }
+
+        bossHealthBar.TakeDamage(DamageToTake);
+        
     }
 }

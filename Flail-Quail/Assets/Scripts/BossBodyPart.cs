@@ -13,11 +13,11 @@ public class BossBodyPart : MonoBehaviour
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
-        activeBoss.TakeDamage(DamageToGiveBoss);
+        activeBoss.HandleTakingDamage(DamageToGiveBoss);
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        activeBoss.TakeDamage(DamageToGiveBoss);
+        activeBoss.HandleTakingDamage(DamageToGiveBoss);
     }
 }
