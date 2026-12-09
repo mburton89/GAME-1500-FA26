@@ -7,12 +7,21 @@ public class Bird : MonoBehaviour
     public float jumpVelocity;
     public AudioSource jumpSound;
     public AudioSource hurtSound;
-    public GameObject EggPrefab;
     Rigidbody2D rigidBody2D;
 
-    public TMP_Text numBullet;
+
+    public GameObject EggPrefab;
+    public GameObject seedPrefab;
+    
     int CurrentAmmo = 100;
     int MaxAmmo = 100; //might not have this
+    public TMP_Text numBullet;
+
+
+    public bool isMachineGun = false;
+    public float fireRate = 0.1f;
+    private float NextFireTime = 0f;
+    private float machineGunEndTime = 0f;
 
     private void Start()
     {
@@ -30,16 +39,61 @@ public class Bird : MonoBehaviour
         {
             Jump();
         }
-
-        //only shoot if i have at least 1 bullet
-        if (Input.GetMouseButtonDown(1) && CurrentAmmo > 0)
+        
+        //machine gun timer
+        if (isMachineGun && Time.time >= machineGunEndTime)
+            {
+                isMachineGun = false;
+                UpdateAmmoUI();
+            }
+        if (isMachineGun)
         {
-            spawnEgg();
-            CurrentAmmo--;
+
             UpdateAmmoUI();
+
+            //Power-up ON
+            if (Input.GetMouseButton(1) && Time.time > NextFireTime)
+            {
+                shoot(seedPrefab);
+                NextFireTime = Time.time + fireRate;
+            }
+
+        }
+        else
+        {
+            //Power-up OFF
+            if(Input.GetMouseButtonDown(1) && CurrentAmmo > 0)
+            {
+                shoot(EggPrefab);
+                CurrentAmmo--;
+                UpdateAmmoUI();
+            }
+        }
+
+        //TEST RUN FOR MACHINE GUN KEY: M
+        if (Input.GetKeyDown(KeyCode.M))
+        {
+            ActivateMachineGun(2f);
         }
 
     }
+
+
+    void shoot(GameObject bulletToSpawn)
+    {
+        Instantiate(bulletToSpawn, transform.position, Quaternion.identity);
+    }
+
+    public void ActivateMachineGun(float duration)
+    {
+        if(isMachineGun)
+        {
+            return;
+        }
+        isMachineGun=true;
+        machineGunEndTime = Time.time + duration;
+    }
+
 
     //TELLS YOU HOW MANY BULLETS YOU HAVE
 
@@ -47,8 +101,18 @@ public class Bird : MonoBehaviour
     {
         if (numBullet != null)
         {
-            numBullet.text = "Ammo: " + CurrentAmmo;
+            if (isMachineGun)
+            {
+                float timeleft = machineGunEndTime - Time.time;
+                numBullet.text = "POWER OF SEED: " + timeleft.ToString("F1") + "s";
+            }
+            else
+            {
+                numBullet.text = "Ammo: " + CurrentAmmo;
+            }
+                
         }
+
     }
 
     //ADDS AMMO
