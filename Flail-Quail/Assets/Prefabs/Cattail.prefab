@@ -11,7 +11,6 @@ GameObject:
   - component: {fileID: 5600973470678291131}
   - component: {fileID: 9048621296745754309}
   - component: {fileID: 2414948929095276945}
-  - component: {fileID: 4313030700125975765}
   m_Layer: 0
   m_Name: Cattail
   m_TagString: Untagged
@@ -29,7 +28,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 31, y: 1, z: 1}
+  m_LocalScale: {x: 31, y: 10, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -81,7 +80,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 1
-  m_Sprite: {fileID: -8198477507142331509, guid: 4659338e8eb1d1346b093223e1410e00, type: 3}
+  m_Sprite: {fileID: 2060923997, guid: d3c6f2183d008514a81f31936bc911bb, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -104,16 +103,3 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cd7a74354c38832458886775628664c7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Cattail
---- !u!114 &4313030700125975765
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 884497030900719408}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 17bf1ad25a6232145827bcb91a54b106, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Bread
-  movementSpeed: 10

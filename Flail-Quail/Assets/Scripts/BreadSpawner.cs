@@ -25,11 +25,12 @@ public class BreadSpawner : MonoBehaviour
         }
         if (Input.GetMouseButtonDown(1) && active == true && secondsPassed >= maxSecondsPassed)
         {
-            spawnCattail();
+            spawnBread();
+            secondsPassed = 0;
         }
     }
 
-    void spawnCattail()
+    void spawnBread()
     {
         GameObject newBread = Instantiate(breadPrefab);
         newBread.transform.position = transform.position;

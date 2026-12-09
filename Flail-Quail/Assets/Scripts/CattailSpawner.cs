@@ -26,6 +26,7 @@ public class CattailSpawner : MonoBehaviour
         if (Input.GetMouseButtonDown(1) && active == true && secondsPassed >= maxSecondsPassed)
         {
             spawnCattail();
+            secondsPassed = 0;
         }
     }
 
