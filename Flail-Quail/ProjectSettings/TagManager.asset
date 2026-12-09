@@ -10,6 +10,11 @@ TagManager:
   - Egg Copy 3
   - Egg Copy 4
   - Egg Copy 5
+  - Ammo
+  - Cattail Power-Up
+  - Bread Power-Up
+  - Eggs Power-Up
+  - Seeds Power-Up
   layers:
   - Default
   - TransparentFX

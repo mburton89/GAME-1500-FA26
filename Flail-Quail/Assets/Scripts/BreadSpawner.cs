@@ -7,7 +7,7 @@ public class BreadSpawner : MonoBehaviour
     public float jumpVelocity;
     public GameObject breadPrefab;
     Rigidbody2D rigidBody2D;
-    public bool active;
+    public bool on = false;
 
     private void Awake()
     {
@@ -23,7 +23,7 @@ public class BreadSpawner : MonoBehaviour
         {
             Jump();
         }
-        if (Input.GetMouseButtonDown(1) && active == true && secondsPassed >= maxSecondsPassed)
+        if (Input.GetMouseButtonDown(1) && on == true && secondsPassed >= maxSecondsPassed)
         {
             spawnBread();
             secondsPassed = 0;

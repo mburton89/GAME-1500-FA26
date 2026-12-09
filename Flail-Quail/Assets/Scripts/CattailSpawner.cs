@@ -1,3 +1,4 @@
+using JetBrains.Annotations;
 using UnityEngine;
 
 public class CattailSpawner : MonoBehaviour
@@ -7,12 +8,11 @@ public class CattailSpawner : MonoBehaviour
     public float jumpVelocity;
     public GameObject cattailPrefab;
     Rigidbody2D rigidBody2D;
-    public bool active;
+    public bool on = false;
 
     private void Awake()
     {
         rigidBody2D = GetComponent<Rigidbody2D>();
-
     }
 
     // Update is called once per frame
@@ -23,7 +23,7 @@ public class CattailSpawner : MonoBehaviour
         {
             Jump();
         }
-        if (Input.GetMouseButtonDown(1) && active == true && secondsPassed >= maxSecondsPassed)
+        if (Input.GetMouseButtonDown(1) && on == true && secondsPassed >= maxSecondsPassed)
         {
             spawnCattail();
             secondsPassed = 0;

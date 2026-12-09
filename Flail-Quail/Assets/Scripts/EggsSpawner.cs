@@ -7,7 +7,7 @@ public class EggsSpawner : MonoBehaviour
     public float jumpVelocity;
     public GameObject eggsPrefab;
     Rigidbody2D rigidBody2D;
-    public bool active;
+    public bool on = false;
 
     private void Awake()
     {
@@ -28,7 +28,7 @@ public class EggsSpawner : MonoBehaviour
         {
             Jump();
         }
-        if (Input.GetMouseButtonDown(1) && active == true && secondsPassed >= maxSecondsPassed)
+        if (Input.GetMouseButtonDown(1) && on == true && secondsPassed >= maxSecondsPassed)
         {
             spawnEggs();
             secondsPassed = 0;
