@@ -89,4 +89,12 @@ public class Bird : MonoBehaviour
         hurtSound.Play();
         GameManager.Instance.GameOver();
     }
+
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.gameObject.CompareTag("Enemy"))
+        {
+            Lose();
+        }
+    }
 }
