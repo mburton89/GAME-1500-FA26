@@ -4,7 +4,17 @@
 TagManager:
   serializedVersion: 3
   tags:
-  - Enemy
+  - Egg Clone
+  - Egg Copy 1
+  - Egg Copy 2
+  - Egg Copy 3
+  - Egg Copy 4
+  - Egg Copy 5
+  - Ammo
+  - Cattail Power-Up
+  - Bread Power-Up
+  - Eggs Power-Up
+  - Seeds Power-Up
   layers:
   - Default
   - TransparentFX
