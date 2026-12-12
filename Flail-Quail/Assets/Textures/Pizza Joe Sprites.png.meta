@@ -1,0 +1,743 @@
+fileFormatVersion: 2
+guid: f5df2bd79c9921a439920e8dc1b373d2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5746074254674428355
+    second: Pizza Joe Sprites_0
+  - first:
+      213: -8805305973164755437
+    second: Pizza Joe Sprites_1
+  - first:
+      213: -7879448597978433684
+    second: Pizza Joe Sprites_2
+  - first:
+      213: 2194529617170614557
+    second: Pizza Joe Sprites_3
+  - first:
+      213: -8093332460164410976
+    second: Pizza Joe Sprites_4
+  - first:
+      213: 4559874151611059714
+    second: Pizza Joe Sprites_5
+  - first:
+      213: 39476448245138453
+    second: Pizza Joe Sprites_6
+  - first:
+      213: -7490135288142081641
+    second: Pizza Joe Sprites_7
+  - first:
+      213: -3183379625978894595
+    second: Pizza Joe Sprites_8
+  - first:
+      213: -5216363085839182647
+    second: Pizza Joe Sprites_9
+  - first:
+      213: 5279137678905307320
+    second: Pizza Joe Sprites_10
+  - first:
+      213: 2690620142986830996
+    second: Pizza Joe Sprites_11
+  - first:
+      213: 6022537684555947593
+    second: Pizza Joe Sprites_12
+  - first:
+      213: -5978081095578654242
+    second: Pizza Joe Sprites_13
+  - first:
+      213: -2556381620775736720
+    second: Pizza Joe Sprites_14
+  - first:
+      213: -3379516199707150625
+    second: Pizza Joe Sprites_15
+  - first:
+      213: -5338639197757847192
+    second: Pizza Joe Sprites_16
+  - first:
+      213: 359595301773663663
+    second: Pizza Joe Sprites_17
+  - first:
+      213: -6084971892913862489
+    second: Pizza Joe Sprites_18
+  - first:
+      213: 9082342071265385746
+    second: Pizza Joe Sprites_19
+  - first:
+      213: -2579000951198524657
+    second: Pizza Joe Sprites_20
+  - first:
+      213: 5858987687379873864
+    second: Pizza Joe Sprites_21
+  - first:
+      213: -574362743308112764
+    second: Pizza Joe Sprites_22
+  - first:
+      213: 4334281567905972956
+    second: Pizza Joe Sprites_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pizza Joe Sprites_0
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 199
+        width: 156
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3efc1dc8e7d140b0800000000000000
+      internalID: -5746074254674428355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pizza Joe Sprites_1
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 195
+        width: 156
+        height: 126
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 316b3e2bed44dc580800000000000000
+      internalID: -8805305973164755437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pizza Joe Sprites_2
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 286
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c67bb8b4f3396a290800000000000000
+      internalID: -7879448597978433684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pizza Joe Sprites_3
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 286
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1947884f09847e10800000000000000
+      internalID: 2194529617170614557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pizza Joe Sprites_4
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 306
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a113cef105beaf80800000000000000
+      internalID: -8093332460164410976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pizza Joe Sprites_5
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 307
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20e4343b16de74f30800000000000000
+      internalID: 4559874151611059714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pizza Joe Sprites_6
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 274
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51445aade9f3c8000800000000000000
+      internalID: 39476448245138453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pizza Joe Sprites_7
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 274
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7915caec3a1bd0890800000000000000
+      internalID: -7490135288142081641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pizza Joe Sprites_8
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 235
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df6ef40b81d52d3d0800000000000000
+      internalID: -3183379625978894595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pizza Joe Sprites_9
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 235
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c458113961cb97b0800000000000000
+      internalID: -5216363085839182647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pizza Joe Sprites_10
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 240
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b0f787bfb3434940800000000000000
+      internalID: 5279137678905307320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pizza Joe Sprites_11
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 240
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 494ad38b3c0075520800000000000000
+      internalID: 2690620142986830996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pizza Joe Sprites_12
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 214
+        width: 4
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94e5c568d1a549350800000000000000
+      internalID: 6022537684555947593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pizza Joe Sprites_13
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 214
+        width: 4
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed96e83bae6990da0800000000000000
+      internalID: -5978081095578654242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pizza Joe Sprites_14
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 16
+        width: 159
+        height: 157
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07a235fc578e58cd0800000000000000
+      internalID: -2556381620775736720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pizza Joe Sprites_15
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 12
+        width: 159
+        height: 157
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd6f6cbfbeb8911d0800000000000000
+      internalID: -3379516199707150625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pizza Joe Sprites_16
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 165
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 869caa95fe759e5b0800000000000000
+      internalID: -5338639197757847192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pizza Joe Sprites_17
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 165
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fad5e11950a8df400800000000000000
+      internalID: 359595301773663663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pizza Joe Sprites_18
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 114
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a802ae8d46dd8ba0800000000000000
+      internalID: -6084971892913862489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pizza Joe Sprites_19
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 114
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21ddb565ef5fa0e70800000000000000
+      internalID: 9082342071265385746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pizza Joe Sprites_20
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 60
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0bda6c8c4c853cd0800000000000000
+      internalID: -2579000951198524657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pizza Joe Sprites_21
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 60
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8403aa9624e4f4150800000000000000
+      internalID: 5858987687379873864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pizza Joe Sprites_22
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 11
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48ca6e8c0247708f0800000000000000
+      internalID: -574362743308112764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pizza Joe Sprites_23
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 11
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd20f8b3f16762c30800000000000000
+      internalID: 4334281567905972956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0c99f4ee9cd536a43996761b6a6d48ad
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Pizza Joe Sprites_0: -5746074254674428355
+      Pizza Joe Sprites_1: -8805305973164755437
+      Pizza Joe Sprites_10: 5279137678905307320
+      Pizza Joe Sprites_11: 2690620142986830996
+      Pizza Joe Sprites_12: 6022537684555947593
+      Pizza Joe Sprites_13: -5978081095578654242
+      Pizza Joe Sprites_14: -2556381620775736720
+      Pizza Joe Sprites_15: -3379516199707150625
+      Pizza Joe Sprites_16: -5338639197757847192
+      Pizza Joe Sprites_17: 359595301773663663
+      Pizza Joe Sprites_18: -6084971892913862489
+      Pizza Joe Sprites_19: 9082342071265385746
+      Pizza Joe Sprites_2: -7879448597978433684
+      Pizza Joe Sprites_20: -2579000951198524657
+      Pizza Joe Sprites_21: 5858987687379873864
+      Pizza Joe Sprites_22: -574362743308112764
+      Pizza Joe Sprites_23: 4334281567905972956
+      Pizza Joe Sprites_3: 2194529617170614557
+      Pizza Joe Sprites_4: -8093332460164410976
+      Pizza Joe Sprites_5: 4559874151611059714
+      Pizza Joe Sprites_6: 39476448245138453
+      Pizza Joe Sprites_7: -7490135288142081641
+      Pizza Joe Sprites_8: -3183379625978894595
+      Pizza Joe Sprites_9: -5216363085839182647
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
