@@ -1,31 +1,32 @@
-using System.Threading;
 using UnityEngine;
 
 public class PizzaJoeAnimation : MonoBehaviour
 {
     public GameObject head;
     public float timer;
-    public float timerFlip;
+    public float timerFlip = 1;
     public float startHeadYPosition;
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    [Header("Animation Settings")]
+    public float timerReset = 2f;
+    public float bobDistance = 0.05f;
+    public float bobSpeed = 1f;
+
     void Start()
     {
-        timer = 2;
-        timerFlip = 1;
+        startHeadYPosition = head.transform.position.y;
     }
 
-    // Update is called once per frame
     void Update()
     {
-        timer -= Time.deltaTime;
+        timer -= Time.deltaTime * bobSpeed;
 
-        if (timer <= -2)
+        if (timer <= -timerReset)
         {
-            timer = 2;
+            timer = timerReset;
             timerFlip *= -1;
         }
 
-        head.transform.position = new Vector2(head.transform.position.x, startHeadYPosition + (timer * .25f * timerFlip));
+        head.transform.position = new Vector2(head.transform.position.x,startHeadYPosition + (timer * bobDistance * timerFlip));
     }
 }

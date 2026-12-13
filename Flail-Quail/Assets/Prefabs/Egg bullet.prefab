@@ -105,7 +105,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: af7246c8e7c082b4e9bc7a06aef6a4b4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EggShot
-  movementSpeed: 5
+  movementSpeed: 20
 --- !u!61 &573653096921635783
 BoxCollider2D:
   m_ObjectHideFlags: 0

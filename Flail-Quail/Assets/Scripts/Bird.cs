@@ -88,7 +88,29 @@ public class Bird : MonoBehaviour
     private void OnCollisionEnter2D(Collision2D collision)
     {
         HandleTakingDamage(1);
+
+        switch (collision.gameObject.tag)
+        {
+            case "Ammo":
+                //Ammo gain
+                break;
+            case "Cattail Power-Up":
+                GameObject.Find("Cattail Spawner").GetComponent<CattailSpawner>().on = true;
+                break;
+            case "Bread Power-Up":
+                //Ammo gain
+                break;
+            case "Eggs Power-Up":
+                //Ammo gain
+                break;
+            case "Seeds Power-Up":
+                //Activate seed power-up
+                break;
+        }
+        Lose();
     }
+
+
 
     public void HandleTakingDamage(int DamageToTake)
     {
@@ -123,6 +145,26 @@ public class Bird : MonoBehaviour
         {
            HandleTakingDamage(1);   
         }
+
+        switch (collision.gameObject.tag)
+        {
+            case "Ammo":
+                //Ammo gain
+                break;
+            case "Cattail Power-Up":
+                GameObject.Find("Cattail Spawner").GetComponent<CattailSpawner>().on = true;
+                break;
+            case "Bread Power-Up":
+                //Ammo gain
+                break;
+            case "Eggs Power-Up":
+                //Ammo gain
+                break;
+            case "Seeds Power-Up":
+                //Activate seed power-up
+                break;
+        }
+        Lose();
     }
 
 
