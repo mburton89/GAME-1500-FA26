@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 3265980673626676554}
   - component: {fileID: 573653096921635783}
   - component: {fileID: -4358944478999112746}
+  - component: {fileID: -5565360631538574410}
   m_Layer: 0
   m_Name: Egg bullet
   m_TagString: Bullet
@@ -81,7 +82,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_Sprite: {fileID: -2413806693520163455, guid: a86470a33a6bf42c4b3595704624658b, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -177,5 +178,18 @@ Rigidbody2D:
     m_Bits: 0
   m_Interpolate: 0
   m_SleepingMode: 1
-  m_CollisionDetection: 0
+  m_CollisionDetection: 1
   m_Constraints: 0
+--- !u!114 &-5565360631538574410
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3132927137353931299}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34ff5c00248e4f84cacf326f53b963cb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GiveDamage
+  extraDamageToGive: 0

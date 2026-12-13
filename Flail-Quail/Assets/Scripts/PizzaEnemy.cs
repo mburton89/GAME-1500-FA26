@@ -29,9 +29,12 @@ public class PizzaEnemy : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.CompareTag("Bullet"))
+        if (collision.gameObject.GetComponent<GiveDamage>())
         {
             health -= 1;
+
+            health -= collision.gameObject.GetComponent<GiveDamage>().extraDamageToGive;
+
             Destroy(collision.gameObject);
         }
     }

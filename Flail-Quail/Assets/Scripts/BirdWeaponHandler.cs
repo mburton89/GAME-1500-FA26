@@ -100,24 +100,36 @@ public class BirdWeaponHandler : MonoBehaviour
         {
             case "Ammo":
                 AddAmmo(10);
+                Destroy(collision.gameObject);
+                SoundManager.instance.powerupCrunch.Play();
                 break;
 
             case "Cattail Power-Up":
                 ActivatePowerUp(AmmoType.CatTail);
+                Destroy(collision.gameObject);
+                SoundManager.instance.powerupCrunch.Play();
                 break;
 
             case "Bread Power-Up":
                 ActivatePowerUp(AmmoType.Bread);
+                Destroy(collision.gameObject);
+                SoundManager.instance.powerupCrunch.Play();
                 break;
 
             case "Eggs Power-Up":
                 ActivatePowerUp(AmmoType.EggSpreadShot);
+                Destroy(collision.gameObject);
+                SoundManager.instance.powerupCrunch.Play();
                 break;
 
             case "Seeds Power-Up":
                 ActivatePowerUp(AmmoType.MachineGun);
+                Destroy(collision.gameObject);
+                SoundManager.instance.powerupCrunch.Play();
                 break;
         }
+
+
     }
 
     // Shoot currently active ammo
@@ -158,6 +170,7 @@ public class BirdWeaponHandler : MonoBehaviour
         {
             Instantiate(seedPrefab, transform.position, Quaternion.identity);
             NextFireTime = Time.time + fireRate;
+            SoundManager.instance.birdShoot.Play();
         }
     }
 

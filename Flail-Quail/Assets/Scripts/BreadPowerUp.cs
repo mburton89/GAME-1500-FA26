@@ -16,9 +16,9 @@ public class BreadPowerUp : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.gameObject == GameObject.Find("Bird"))
-        {
-            GameObject.Find("Bread Spawner").GetComponent<BreadSpawner>().on = true;
-        }
+        //if (collision.gameObject == GameObject.Find("Bird"))
+        //{
+        //    GameObject.Find("Bread Spawner").GetComponent<BreadSpawner>().on = true;
+        //}
     }
 }
