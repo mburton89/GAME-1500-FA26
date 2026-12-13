@@ -864,9 +864,105 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 942804650088132121, guid: 0fc68611b5db92248a01bd1a7e23241c, type: 3}
+      propertyPath: m_PlayOnAwake
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 949114758759937772, guid: 0fc68611b5db92248a01bd1a7e23241c, type: 3}
+      propertyPath: m_PlayOnAwake
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 956428905178315879, guid: 0fc68611b5db92248a01bd1a7e23241c, type: 3}
+      propertyPath: m_PlayOnAwake
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1573935508690219674, guid: 0fc68611b5db92248a01bd1a7e23241c, type: 3}
+      propertyPath: m_PlayOnAwake
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1879189934810105300, guid: 0fc68611b5db92248a01bd1a7e23241c, type: 3}
+      propertyPath: m_PlayOnAwake
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1908899021271515276, guid: 0fc68611b5db92248a01bd1a7e23241c, type: 3}
+      propertyPath: m_PlayOnAwake
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2039057099067598695, guid: 0fc68611b5db92248a01bd1a7e23241c, type: 3}
+      propertyPath: m_PlayOnAwake
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2406631173101472199, guid: 0fc68611b5db92248a01bd1a7e23241c, type: 3}
+      propertyPath: m_PlayOnAwake
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2553980298059055020, guid: 0fc68611b5db92248a01bd1a7e23241c, type: 3}
+      propertyPath: m_PlayOnAwake
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2563142666903149755, guid: 0fc68611b5db92248a01bd1a7e23241c, type: 3}
+      propertyPath: m_PlayOnAwake
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2942850382867915547, guid: 0fc68611b5db92248a01bd1a7e23241c, type: 3}
+      propertyPath: m_PlayOnAwake
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3592669140094910252, guid: 0fc68611b5db92248a01bd1a7e23241c, type: 3}
+      propertyPath: m_PlayOnAwake
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4152314106961142670, guid: 0fc68611b5db92248a01bd1a7e23241c, type: 3}
       propertyPath: m_Name
       value: Audio Prefab
+      objectReference: {fileID: 0}
+    - target: {fileID: 4165799996196575644, guid: 0fc68611b5db92248a01bd1a7e23241c, type: 3}
+      propertyPath: m_PlayOnAwake
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4208457709417461002, guid: 0fc68611b5db92248a01bd1a7e23241c, type: 3}
+      propertyPath: m_PlayOnAwake
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4380766220927620934, guid: 0fc68611b5db92248a01bd1a7e23241c, type: 3}
+      propertyPath: m_PlayOnAwake
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4985572668053974465, guid: 0fc68611b5db92248a01bd1a7e23241c, type: 3}
+      propertyPath: m_PlayOnAwake
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5567911044929583726, guid: 0fc68611b5db92248a01bd1a7e23241c, type: 3}
+      propertyPath: m_PlayOnAwake
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5997324198197390293, guid: 0fc68611b5db92248a01bd1a7e23241c, type: 3}
+      propertyPath: m_PlayOnAwake
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6921028755840733127, guid: 0fc68611b5db92248a01bd1a7e23241c, type: 3}
+      propertyPath: m_PlayOnAwake
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6956346523378212182, guid: 0fc68611b5db92248a01bd1a7e23241c, type: 3}
+      propertyPath: m_PlayOnAwake
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6985054766771386980, guid: 0fc68611b5db92248a01bd1a7e23241c, type: 3}
+      propertyPath: m_PlayOnAwake
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7108096774090807618, guid: 0fc68611b5db92248a01bd1a7e23241c, type: 3}
+      propertyPath: m_PlayOnAwake
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7454570951624790767, guid: 0fc68611b5db92248a01bd1a7e23241c, type: 3}
+      propertyPath: m_PlayOnAwake
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8076228535537287106, guid: 0fc68611b5db92248a01bd1a7e23241c, type: 3}
+      propertyPath: m_PlayOnAwake
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -3109,7 +3205,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &1699652223
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3122,8 +3218,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7ff0f656474668146b7df1bed0f2ee87, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PipeSpawnManager
-  maxSecondsPassed: 1.5
-  pipesPrefab: {fileID: 8786472330700390428, guid: 8c3db760aa3a59d40ad3800c63859782, type: 3}
+  maxSecondsPassed: 3
+  pipesPrefab:
+  - {fileID: 8786472330700390428, guid: b71cac91f1a3cd04dae1bd427a17df27, type: 3}
+  - {fileID: 8786472330700390428, guid: 35e204e38434d174f8fd6f85dbea1ce6, type: 3}
   maxRandY: 1
 --- !u!4 &1699652224
 Transform:
