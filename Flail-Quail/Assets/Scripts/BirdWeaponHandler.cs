@@ -15,15 +15,24 @@ public class BirdWeaponHandler : MonoBehaviour
     int CurrentAmmo = 100;
     int MaxAmmo = 100;
 
-    [Header("Machine Gun Settings")]
-    public bool isMachineGun = false;
+    [Header("Power-Up Settings")]
+    public float powerUpDuration = 5f;
     public float fireRate = 0.1f;
-    public float machineGunDuration = 2f;
-
-    private float NextFireTime = 0f;
-    private float machineGunEndTime = 0f;
-
     public float catTailXOffset;
+
+    private float powerUpEndTime;
+    private float NextFireTime;
+
+    public enum AmmoType
+    {
+        Normal,
+        MachineGun,
+        CatTail,
+        EggSpreadShot,
+        Bread
+    }
+
+    public AmmoType activeAmmoType = AmmoType.Normal;
 
     void Start()
     {
@@ -32,154 +41,187 @@ public class BirdWeaponHandler : MonoBehaviour
 
     void Update()
     {
-        // Machine Gun Timer
-        if (isMachineGun && Time.time >= machineGunEndTime)
+        // Check if power-up has expired
+        if (activeAmmoType != AmmoType.Normal && Time.time >= powerUpEndTime)
         {
-            isMachineGun = false;
+            activeAmmoType = AmmoType.Normal;
             UpdateAmmoUI();
         }
 
-        // Normal Egg Shooting
-        if (!isMachineGun && CurrentAmmo > 0)
+        // Shoot active ammo type
+        if (Input.GetMouseButtonDown(1) || Input.GetKeyDown(KeyCode.Space))
         {
-            if ((Input.GetMouseButtonDown(1) || Input.GetKeyDown(KeyCode.Space)) ||
-                Input.GetKeyDown(KeyCode.Alpha1))
+            if (activeAmmoType == AmmoType.MachineGun)
             {
-                spawnEgg();
-                CurrentAmmo--;
-                UpdateAmmoUI();
+                ShootMachineGun();
+            }
+            else
+            {
+                Shoot();
             }
         }
 
-        // Weapon Selection
-        if (Input.GetKey(KeyCode.Alpha2) && isMachineGun)
+        // Machine gun continuous firing
+        if (activeAmmoType == AmmoType.MachineGun && Input.GetMouseButton(1))
         {
-            if (Time.time >= NextFireTime)
-            {
-                Instantiate(seedPrefab, transform.position, Quaternion.identity);
-                NextFireTime = Time.time + fireRate;
-            }
+            ShootMachineGun();
         }
+
+        // TESTING WEAPONS
+        if (Input.GetKeyDown(KeyCode.Alpha1))
+            ActivatePowerUp(AmmoType.Normal);
+
+        if (Input.GetKeyDown(KeyCode.Alpha2))
+            ActivatePowerUp(AmmoType.MachineGun);
 
         if (Input.GetKeyDown(KeyCode.Alpha3))
-        {
-            SpawnEggSpreadShot();
-        }
-        else if (Input.GetKeyDown(KeyCode.Alpha4))
-        {
-            SpawnBread();
-        }
-        else if (Input.GetKeyDown(KeyCode.Alpha5))
-        {
-            SpawnCattail();
-        }
+            ActivatePowerUp(AmmoType.EggSpreadShot);
 
-        // Update Machine Gun UI
-        if (isMachineGun)
-        {
-            UpdateAmmoUI();
-        }
+        if (Input.GetKeyDown(KeyCode.Alpha4))
+            ActivatePowerUp(AmmoType.Bread);
+
+        if (Input.GetKeyDown(KeyCode.Alpha5))
+            ActivatePowerUp(AmmoType.CatTail);
     }
 
-    public void ActivateMachineGun(float duration)
+    // Activate a power-up
+    void ActivatePowerUp(AmmoType newAmmoType)
     {
-        if (isMachineGun)
-            return;
+        activeAmmoType = newAmmoType;
+        powerUpEndTime = Time.time + powerUpDuration;
 
-        isMachineGun = true;
-        machineGunEndTime = Time.time + duration;
         UpdateAmmoUI();
     }
 
+    // Handle collected power-ups
     private void OnTriggerEnter2D(Collider2D collision)
     {
         switch (collision.gameObject.tag)
         {
             case "Ammo":
-                // Ammo gain
+                AddAmmo(10);
                 break;
 
             case "Cattail Power-Up":
-                GameObject.Find("Cattail Spawner").GetComponent<CattailSpawner>().on = true;
+                ActivatePowerUp(AmmoType.CatTail);
                 break;
 
             case "Bread Power-Up":
-                // Ammo gain
+                ActivatePowerUp(AmmoType.Bread);
                 break;
 
             case "Eggs Power-Up":
-                // Ammo gain
+                ActivatePowerUp(AmmoType.EggSpreadShot);
                 break;
 
             case "Seeds Power-Up":
-                ActivateMachineGun(machineGunDuration);
+                ActivatePowerUp(AmmoType.MachineGun);
                 break;
+        }
+    }
+
+    // Shoot currently active ammo
+    void Shoot()
+    {
+        switch (activeAmmoType)
+        {
+            case AmmoType.Normal:
+                if (CurrentAmmo > 0)
+                {
+                    spawnEgg();
+                    CurrentAmmo--;
+                }
+                break;
+
+            case AmmoType.CatTail:
+                SpawnCattail();
+                break;
+
+            case AmmoType.EggSpreadShot:
+                SpawnEggSpreadShot();
+                break;
+
+            case AmmoType.Bread:
+                SpawnBread();
+                break;
+        }
+
+        UpdateAmmoUI();
+
+        SoundManager.instance.birdShoot.Play();
+    }
+
+    // Machine gun firing
+    void ShootMachineGun()
+    {
+        if (Time.time >= NextFireTime)
+        {
+            Instantiate(seedPrefab, transform.position, Quaternion.identity);
+            NextFireTime = Time.time + fireRate;
         }
     }
 
     void SpawnEggSpreadShot()
     {
+        float[] angles = { 45f, 30f, 0f, -30f, -45f };
 
-        GameObject newEgg1 = Instantiate(eggsPrefab);
-        newEgg1.transform.position = transform.position;
-        newEgg1.transform.rotation = transform.rotation;
-        newEgg1.tag = "Egg Copy 1";
-        newEgg1.transform.Rotate(0.0f, 0.0f, 45.0f);
-        Destroy(newEgg1, 5);
-        GameObject newEgg2 = Instantiate(eggsPrefab);
-        newEgg2.transform.position = transform.position;
-        newEgg2.transform.rotation = transform.rotation;
-        newEgg2.tag = "Egg Copy 2";
-        newEgg2.transform.Rotate(0.0f, 0.0f, 30.0f);
-        Destroy(newEgg2, 5);
-        GameObject newEgg3 = Instantiate(eggsPrefab);
-        newEgg3.transform.position = transform.position;
-        newEgg3.transform.rotation = transform.rotation;
-        newEgg3.tag = "Egg Copy 3";
-        newEgg3.transform.Rotate(0.0f, 0.0f, 0.0f);
-        Destroy(newEgg3, 5);
-        GameObject newEgg4 = Instantiate(eggsPrefab);
-        newEgg4.transform.position = transform.position;
-        newEgg4.transform.rotation = transform.rotation;
-        newEgg4.tag = "Egg Copy 4";
-        newEgg4.transform.Rotate(0.0f, 0.0f, -30.0f);
-        Destroy(newEgg4, 5);
-        GameObject newEgg5 = Instantiate(eggsPrefab);
-        newEgg5.transform.position = transform.position;
-        newEgg5.transform.rotation = transform.rotation;
-        newEgg5.tag = "Egg Copy 5";
-        newEgg5.transform.Rotate(0.0f, 0.0f, -45.0f);
-        Destroy(newEgg5, 5);
-        
+        for (int i = 0; i < angles.Length; i++)
+        {
+            GameObject newEgg = Instantiate(eggsPrefab, transform.position, transform.rotation);
+            newEgg.tag = "Egg Copy " + (i + 1);
+            newEgg.transform.Rotate(0f, 0f, angles[i]);
+            Destroy(newEgg, 5f);
+        }
     }
 
     void SpawnCattail()
     {
-        Vector3 spawnPosition = new Vector3(transform.position.x + catTailXOffset, transform.position.y, transform.position.z);
+        Vector3 spawnPosition = new Vector3(
+            transform.position.x + catTailXOffset,
+            transform.position.y,
+            transform.position.z
+        );
 
-        GameObject newCattail = Instantiate(cattailPrefab, spawnPosition, transform.rotation, transform);
+        GameObject newCattail = Instantiate(
+            cattailPrefab,
+            spawnPosition,
+            transform.rotation,
+            transform
+        );
+
         Destroy(newCattail, 1f);
     }
 
     void SpawnBread()
     {
-        GameObject newBread = Instantiate(breadPrefab, transform.position, transform.rotation);
+        GameObject newBread = Instantiate(
+            breadPrefab,
+            transform.position,
+            transform.rotation
+        );
+
         Destroy(newBread, 5f);
+    }
+
+    void spawnEgg()
+    {
+        Instantiate(normalBullet, transform.position, Quaternion.identity);
     }
 
     void UpdateAmmoUI()
     {
-        if (numBullet != null)
+        if (numBullet == null)
+            return;
+
+        if (activeAmmoType != AmmoType.Normal)
         {
-            if (isMachineGun)
-            {
-                float timeleft = machineGunEndTime - Time.time;
-                numBullet.text = "POWER OF SEED: " + timeleft.ToString("F1") + "s";
-            }
-            else
-            {
-                numBullet.text = "Ammo: " + CurrentAmmo;
-            }
+            float timeLeft = Mathf.Max(0, powerUpEndTime - Time.time);
+
+            numBullet.text = activeAmmoType + ": " + timeLeft.ToString("F1") + "s";
+        }
+        else
+        {
+            numBullet.text = "Ammo: " + CurrentAmmo;
         }
     }
 
@@ -188,10 +230,5 @@ public class BirdWeaponHandler : MonoBehaviour
         CurrentAmmo += amount;
         CurrentAmmo = Mathf.Min(CurrentAmmo, MaxAmmo);
         UpdateAmmoUI();
-    }
-
-    void spawnEgg()
-    {
-        Instantiate(normalBullet, transform.position, Quaternion.identity);
     }
 }

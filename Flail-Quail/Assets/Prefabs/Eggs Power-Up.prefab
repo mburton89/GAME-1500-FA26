@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 753190567596549731}
   - component: {fileID: 1542203727009635019}
   - component: {fileID: 8809614018748793238}
+  - component: {fileID: 1628859826966640988}
   m_Layer: 0
   m_Name: Eggs Power-Up
   m_TagString: Eggs Power-Up
@@ -145,8 +146,21 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4322728382460602817}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 512afca61fb73a14aae3d3b985a0b114, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EggsPowerUp
+--- !u!114 &1628859826966640988
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4322728382460602817}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 11d4b941e670d6f41b9a450eb9311ef9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MoveLeft
+  movementSpeed: 2

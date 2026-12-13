@@ -1,0 +1,1391 @@
+fileFormatVersion: 2
+guid: ab7ea17db08100f45854b0f01b8f2d1b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7826454967625144522
+    second: craig_duckward_spritesheetV4_0
+  - first:
+      213: 342282487892382269
+    second: craig_duckward_spritesheetV4_1
+  - first:
+      213: 1517805022275440518
+    second: craig_duckward_spritesheetV4_2
+  - first:
+      213: -4336850970295451774
+    second: craig_duckward_spritesheetV4_3
+  - first:
+      213: 4148215500337023842
+    second: craig_duckward_spritesheetV4_4
+  - first:
+      213: -5809119387478807220
+    second: craig_duckward_spritesheetV4_5
+  - first:
+      213: 8915913144969290410
+    second: craig_duckward_spritesheetV4_6
+  - first:
+      213: 7423079609085752490
+    second: craig_duckward_spritesheetV4_7
+  - first:
+      213: 1511670517072857581
+    second: craig_duckward_spritesheetV4_8
+  - first:
+      213: -558372825951641176
+    second: craig_duckward_spritesheetV4_9
+  - first:
+      213: 5232027066987329540
+    second: craig_duckward_spritesheetV4_10
+  - first:
+      213: 3057087992797816004
+    second: craig_duckward_spritesheetV4_11
+  - first:
+      213: 1521078278482902238
+    second: craig_duckward_spritesheetV4_12
+  - first:
+      213: -66227514140993798
+    second: craig_duckward_spritesheetV4_13
+  - first:
+      213: 8262600343560404554
+    second: craig_duckward_spritesheetV4_14
+  - first:
+      213: 3229275193693104130
+    second: craig_duckward_spritesheetV4_15
+  - first:
+      213: 7035063336186559342
+    second: craig_duckward_spritesheetV4_16
+  - first:
+      213: 5606504942624303359
+    second: craig_duckward_spritesheetV4_17
+  - first:
+      213: 3630315429219278041
+    second: craig_duckward_spritesheetV4_18
+  - first:
+      213: 7541216298253927251
+    second: craig_duckward_spritesheetV4_19
+  - first:
+      213: -4875486664711730790
+    second: craig_duckward_spritesheetV4_20
+  - first:
+      213: -5671167641024958945
+    second: craig_duckward_spritesheetV4_21
+  - first:
+      213: 5534815997429657910
+    second: craig_duckward_spritesheetV4_22
+  - first:
+      213: -3203591119697701942
+    second: craig_duckward_spritesheetV4_23
+  - first:
+      213: -849491383123567612
+    second: craig_duckward_spritesheetV4_24
+  - first:
+      213: -5538842118399954335
+    second: craig_duckward_spritesheetV4_25
+  - first:
+      213: 4254527204705852936
+    second: craig_duckward_spritesheetV4_26
+  - first:
+      213: 5471715103086277250
+    second: craig_duckward_spritesheetV4_27
+  - first:
+      213: 5516669168656222391
+    second: craig_duckward_spritesheetV4_28
+  - first:
+      213: 7066304839252677670
+    second: craig_duckward_spritesheetV4_29
+  - first:
+      213: -614776727735746415
+    second: craig_duckward_spritesheetV4_30
+  - first:
+      213: -8383620628172994116
+    second: craig_duckward_spritesheetV4_31
+  - first:
+      213: -4056548481431143328
+    second: craig_duckward_spritesheetV4_32
+  - first:
+      213: 3894367809463638097
+    second: craig_duckward_spritesheetV4_33
+  - first:
+      213: 2450849945024530741
+    second: craig_duckward_spritesheetV4_34
+  - first:
+      213: -1315370654747747864
+    second: craig_duckward_spritesheetV4_35
+  - first:
+      213: -1596971118466997604
+    second: craig_duckward_spritesheetV4_36
+  - first:
+      213: 7684035831775321218
+    second: craig_duckward_spritesheetV4_37
+  - first:
+      213: -5217637666556545174
+    second: craig_duckward_spritesheetV4_38
+  - first:
+      213: -5245140996379532935
+    second: craig_duckward_spritesheetV4_39
+  - first:
+      213: 748053569224999969
+    second: craig_duckward_spritesheetV4_40
+  - first:
+      213: -537630390890339308
+    second: craig_duckward_spritesheetV4_41
+  - first:
+      213: 1759213410303324214
+    second: craig_duckward_spritesheetV4_42
+  - first:
+      213: 4189946497146874104
+    second: craig_duckward_spritesheetV4_43
+  - first:
+      213: -5910771028135754750
+    second: craig_duckward_spritesheetV4_44
+  - first:
+      213: -1418761336161962909
+    second: craig_duckward_spritesheetV4_45
+  - first:
+      213: 4652630985514186757
+    second: craig_duckward_spritesheetV4_46
+  - first:
+      213: 2869094928135000273
+    second: craig_duckward_spritesheetV4_47
+  - first:
+      213: -8700293485995959165
+    second: craig_duckward_spritesheetV4_48
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_0
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 947
+        width: 66
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac853e3a3572d9c60800000000000000
+      internalID: 7826454967625144522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_1
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 943
+        width: 65
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3299a7fb1800c400800000000000000
+      internalID: 342282487892382269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_2
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 941
+        width: 70
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68f080740a3501510800000000000000
+      internalID: 1517805022275440518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_3
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 950
+        width: 38
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28f3bb7250960d3c0800000000000000
+      internalID: -4336850970295451774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_4
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 949
+        width: 39
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26b8b55f40c619930800000000000000
+      internalID: 4148215500337023842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_5
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 949
+        width: 38
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4dad73f1bcd16fa0800000000000000
+      internalID: -5809119387478807220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_6
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 950
+        width: 36
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa2612e44cfabbb70800000000000000
+      internalID: 8915913144969290410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_7
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 950
+        width: 36
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa470074393140760800000000000000
+      internalID: 7423079609085752490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_8
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 954
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de90f8b73588af410800000000000000
+      internalID: 1511670517072857581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_9
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 952
+        width: 39
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a1ebe88fd24048f0800000000000000
+      internalID: -558372825951641176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_10
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 951
+        width: 44
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 408320f95e4eb9840800000000000000
+      internalID: 5232027066987329540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_11
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 881
+        width: 68
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c463d11555fc6a20800000000000000
+      internalID: 3057087992797816004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_12
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 879
+        width: 64
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edc3980a2a4fb1510800000000000000
+      internalID: 1521078278482902238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_13
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 879
+        width: 67
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af6d4414d66b41ff0800000000000000
+      internalID: -66227514140993798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_14
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 905
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4e30fe3c37aaa270800000000000000
+      internalID: 8262600343560404554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_15
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 905
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 208ee02eda0b0dc20800000000000000
+      internalID: 3229275193693104130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_16
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 902
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6b36c5b4d091a160800000000000000
+      internalID: 7035063336186559342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_17
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 907
+        width: 27
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff8e7907a8e4ecd40800000000000000
+      internalID: 5606504942624303359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_18
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 903
+        width: 27
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dc1c3d06a8716230800000000000000
+      internalID: 3630315429219278041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_19
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 899
+        width: 27
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 353cfc7a448c7a860800000000000000
+      internalID: 7541216298253927251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_20
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 882
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9904bab5bac65cb0800000000000000
+      internalID: -4875486664711730790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_21
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 848
+        width: 44
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1e640fd317fb41b0800000000000000
+      internalID: -5671167641024958945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_22
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 887
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 631b1ff23dd9fcc40800000000000000
+      internalID: 5534815997429657910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_23
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 886
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac392d899de8a83d0800000000000000
+      internalID: -3203591119697701942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_24
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 877
+        width: 44
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40c1a2d76100634f0800000000000000
+      internalID: -849491383123567612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_25
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 886
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1627cc970741223b0800000000000000
+      internalID: -5538842118399954335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_26
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 807
+        width: 77
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80e5ab383fd1b0b30800000000000000
+      internalID: 4254527204705852936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_27
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 806
+        width: 68
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 282f89755ef6feb40800000000000000
+      internalID: 5471715103086277250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_28
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 809
+        width: 69
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b88a1d51652f8c40800000000000000
+      internalID: 5516669168656222391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_29
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 708
+        width: 18
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 624974affce801260800000000000000
+      internalID: 7066304839252677670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_30
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 849
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1904227c2dfd777f0800000000000000
+      internalID: -614776727735746415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_31
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 703
+        width: 29
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb98c1ef47567ab80800000000000000
+      internalID: -8383620628172994116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_32
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 705
+        width: 70
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06c752e06ae34b7c0800000000000000
+      internalID: -4056548481431143328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_33
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 770
+        width: 73
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 158dbc3b3e29b0630800000000000000
+      internalID: 3894367809463638097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_34
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 691
+        width: 73
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53909f23a0b230220800000000000000
+      internalID: 2450849945024530741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_35
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 510
+        width: 23
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e999cfcb5ddebde0800000000000000
+      internalID: -1315370654747747864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_36
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 604
+        width: 73
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9267379a3b66d9e0800000000000000
+      internalID: -1596971118466997604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_37
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 498
+        width: 25
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28c575290ed23aa60800000000000000
+      internalID: 7684035831775321218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_38
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 526
+        width: 67
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a67f23ebf2a3797b0800000000000000
+      internalID: -5217637666556545174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_39
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 354
+        width: 25
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 971a5f1cd048537b0800000000000000
+      internalID: -5245140996379532935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_40
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 455
+        width: 68
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1248e9202ce916a00800000000000000
+      internalID: 748053569224999969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_41
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 368
+        width: 27
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 414e68a0204f988f0800000000000000
+      internalID: -537630390890339308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_42
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 381
+        width: 74
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 630bb35a64bf96810800000000000000
+      internalID: 1759213410303324214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_43
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 54
+        width: 33
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f8e45ec32ea52a30800000000000000
+      internalID: 4189946497146874104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_44
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 311
+        width: 67
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2044c470119b8fda0800000000000000
+      internalID: -5910771028135754750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_45
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 54
+        width: 27
+        height: 265
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 364f109e41c8f4ce0800000000000000
+      internalID: -1418761336161962909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_46
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 229
+        width: 73
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5087c8a0b37719040800000000000000
+      internalID: 4652630985514186757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_47
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 154
+        width: 73
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d09c52d2a211d720800000000000000
+      internalID: 2869094928135000273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: craig_duckward_spritesheetV4_48
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 51
+        width: 73
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38cd09dab29524780800000000000000
+      internalID: -8700293485995959165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      craig_duckward_spritesheetV4_0: 7826454967625144522
+      craig_duckward_spritesheetV4_1: 342282487892382269
+      craig_duckward_spritesheetV4_10: 5232027066987329540
+      craig_duckward_spritesheetV4_11: 3057087992797816004
+      craig_duckward_spritesheetV4_12: 1521078278482902238
+      craig_duckward_spritesheetV4_13: -66227514140993798
+      craig_duckward_spritesheetV4_14: 8262600343560404554
+      craig_duckward_spritesheetV4_15: 3229275193693104130
+      craig_duckward_spritesheetV4_16: 7035063336186559342
+      craig_duckward_spritesheetV4_17: 5606504942624303359
+      craig_duckward_spritesheetV4_18: 3630315429219278041
+      craig_duckward_spritesheetV4_19: 7541216298253927251
+      craig_duckward_spritesheetV4_2: 1517805022275440518
+      craig_duckward_spritesheetV4_20: -4875486664711730790
+      craig_duckward_spritesheetV4_21: -5671167641024958945
+      craig_duckward_spritesheetV4_22: 5534815997429657910
+      craig_duckward_spritesheetV4_23: -3203591119697701942
+      craig_duckward_spritesheetV4_24: -849491383123567612
+      craig_duckward_spritesheetV4_25: -5538842118399954335
+      craig_duckward_spritesheetV4_26: 4254527204705852936
+      craig_duckward_spritesheetV4_27: 5471715103086277250
+      craig_duckward_spritesheetV4_28: 5516669168656222391
+      craig_duckward_spritesheetV4_29: 7066304839252677670
+      craig_duckward_spritesheetV4_3: -4336850970295451774
+      craig_duckward_spritesheetV4_30: -614776727735746415
+      craig_duckward_spritesheetV4_31: -8383620628172994116
+      craig_duckward_spritesheetV4_32: -4056548481431143328
+      craig_duckward_spritesheetV4_33: 3894367809463638097
+      craig_duckward_spritesheetV4_34: 2450849945024530741
+      craig_duckward_spritesheetV4_35: -1315370654747747864
+      craig_duckward_spritesheetV4_36: -1596971118466997604
+      craig_duckward_spritesheetV4_37: 7684035831775321218
+      craig_duckward_spritesheetV4_38: -5217637666556545174
+      craig_duckward_spritesheetV4_39: -5245140996379532935
+      craig_duckward_spritesheetV4_4: 4148215500337023842
+      craig_duckward_spritesheetV4_40: 748053569224999969
+      craig_duckward_spritesheetV4_41: -537630390890339308
+      craig_duckward_spritesheetV4_42: 1759213410303324214
+      craig_duckward_spritesheetV4_43: 4189946497146874104
+      craig_duckward_spritesheetV4_44: -5910771028135754750
+      craig_duckward_spritesheetV4_45: -1418761336161962909
+      craig_duckward_spritesheetV4_46: 4652630985514186757
+      craig_duckward_spritesheetV4_47: 2869094928135000273
+      craig_duckward_spritesheetV4_48: -8700293485995959165
+      craig_duckward_spritesheetV4_5: -5809119387478807220
+      craig_duckward_spritesheetV4_6: 8915913144969290410
+      craig_duckward_spritesheetV4_7: 7423079609085752490
+      craig_duckward_spritesheetV4_8: 1511670517072857581
+      craig_duckward_spritesheetV4_9: -558372825951641176
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 1962904675200032047}
   - component: {fileID: 4416825832137365131}
   - component: {fileID: 1972469523993919518}
+  - component: {fileID: -2971981651042501720}
   m_Layer: 0
   m_Name: Cattail Power-Up
   m_TagString: Cattail Power-Up
@@ -145,8 +146,21 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2615150291744999183}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 7e00b9b773da5a742964d4bd3b787799, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CattailPowerUp
+--- !u!114 &-2971981651042501720
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2615150291744999183}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 11d4b941e670d6f41b9a450eb9311ef9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MoveLeft
+  movementSpeed: 2

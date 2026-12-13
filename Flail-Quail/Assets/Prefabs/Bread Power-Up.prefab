@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 4134136155022540640}
   - component: {fileID: 5601918175239407837}
   - component: {fileID: 1003395070522114929}
+  - component: {fileID: -5928684950640687488}
   m_Layer: 0
   m_Name: Bread Power-Up
   m_TagString: Bread Power-Up
@@ -145,8 +146,21 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2258616506358799943}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: f132c5d9100ebb944bc502a48ebf4bdd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BreadPowerUp
+--- !u!114 &-5928684950640687488
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2258616506358799943}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 11d4b941e670d6f41b9a450eb9311ef9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MoveLeft
+  movementSpeed: 2
