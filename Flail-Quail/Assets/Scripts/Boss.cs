@@ -15,14 +15,14 @@ public class Boss : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.Alpha1))
-        {
-            HandleTakingDamage(1);
-        }
-        else if (Input.GetKeyDown(KeyCode.Alpha2))
-        {
-            HandleTakingDamage(2);
-        }
+        //if (Input.GetKeyDown(KeyCode.Alpha1))
+        //{
+        //    HandleTakingDamage(1);
+        //}
+        //else if (Input.GetKeyDown(KeyCode.Alpha2))
+        //{
+        //    HandleTakingDamage(2);
+        //}
     }
 
     public void HandleTakingDamage(int DamageToTake)

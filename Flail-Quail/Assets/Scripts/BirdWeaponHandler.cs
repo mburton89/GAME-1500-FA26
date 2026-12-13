@@ -5,7 +5,7 @@ using UnityEngine;
 public class BirdWeaponHandler : MonoBehaviour
 {
     public GameObject normalBullet;
-    public GameObject eggSpreadShotPrefab;
+    public GameObject eggsPrefab;
     public GameObject seedPrefab;
     public GameObject cattailPrefab;
     public GameObject breadPrefab;
@@ -22,6 +22,8 @@ public class BirdWeaponHandler : MonoBehaviour
 
     private float NextFireTime = 0f;
     private float machineGunEndTime = 0f;
+
+    public float catTailXOffset;
 
     void Start()
     {
@@ -117,20 +119,45 @@ public class BirdWeaponHandler : MonoBehaviour
 
     void SpawnEggSpreadShot()
     {
-        float[] angles = { 45f, 30f, 0f, -30f, -45f };
 
-        foreach (float angle in angles)
-        {
-            GameObject newEgg = Instantiate(eggSpreadShotPrefab, transform.position, transform.rotation);
-            newEgg.transform.Rotate(0f, 0f, angle);
-            newEgg.tag = "Egg Copy 3";
-            Destroy(newEgg, 5f);
-        }
+        GameObject newEgg1 = Instantiate(eggsPrefab);
+        newEgg1.transform.position = transform.position;
+        newEgg1.transform.rotation = transform.rotation;
+        newEgg1.tag = "Egg Copy 1";
+        newEgg1.transform.Rotate(0.0f, 0.0f, 45.0f);
+        Destroy(newEgg1, 5);
+        GameObject newEgg2 = Instantiate(eggsPrefab);
+        newEgg2.transform.position = transform.position;
+        newEgg2.transform.rotation = transform.rotation;
+        newEgg2.tag = "Egg Copy 2";
+        newEgg2.transform.Rotate(0.0f, 0.0f, 30.0f);
+        Destroy(newEgg2, 5);
+        GameObject newEgg3 = Instantiate(eggsPrefab);
+        newEgg3.transform.position = transform.position;
+        newEgg3.transform.rotation = transform.rotation;
+        newEgg3.tag = "Egg Copy 3";
+        newEgg3.transform.Rotate(0.0f, 0.0f, 0.0f);
+        Destroy(newEgg3, 5);
+        GameObject newEgg4 = Instantiate(eggsPrefab);
+        newEgg4.transform.position = transform.position;
+        newEgg4.transform.rotation = transform.rotation;
+        newEgg4.tag = "Egg Copy 4";
+        newEgg4.transform.Rotate(0.0f, 0.0f, -30.0f);
+        Destroy(newEgg4, 5);
+        GameObject newEgg5 = Instantiate(eggsPrefab);
+        newEgg5.transform.position = transform.position;
+        newEgg5.transform.rotation = transform.rotation;
+        newEgg5.tag = "Egg Copy 5";
+        newEgg5.transform.Rotate(0.0f, 0.0f, -45.0f);
+        Destroy(newEgg5, 5);
+        
     }
 
     void SpawnCattail()
     {
-        GameObject newCattail = Instantiate(cattailPrefab, transform.position, transform.rotation);
+        Vector3 spawnPosition = new Vector3(transform.position.x + catTailXOffset, transform.position.y, transform.position.z);
+
+        GameObject newCattail = Instantiate(cattailPrefab, spawnPosition, transform.rotation, transform);
         Destroy(newCattail, 1f);
     }
 
