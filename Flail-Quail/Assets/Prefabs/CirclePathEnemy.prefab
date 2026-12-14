@@ -141,6 +141,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CircleEnemyBody
   cpe: {fileID: 2692617950169352874}
+  whiteFlashMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  spriteRenderer: {fileID: 7957886008049331041}
+  flashDuration: 0.1
 --- !u!1 &5965439271751717706
 GameObject:
   m_ObjectHideFlags: 0
@@ -186,6 +189,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76675b36ae2a7fe4fa07e824e641dc5d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CirclePathEnemy
-  health: 1
+  health: 3
   speed: 5
   rotationSpeed: 180

@@ -1,19 +1,13 @@
+
 using UnityEngine;
-using static UnityEngine.GraphicsBuffer;
+using System.Collections;
 
 public class CirclePathEnemy : MonoBehaviour
 {
-    public int health = 15;
+    public int health;
     public float speed = 5;
     public float rotationSpeed = 50;
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-
-    }
-
-    // Update is called once per frame
     void Update()
     {
         Movement();
@@ -26,20 +20,26 @@ public class CirclePathEnemy : MonoBehaviour
 
     void Movement()
     {
-        transform.position = new Vector2(transform.position.x - (speed * Time.deltaTime), transform.position.y);
+        transform.position = new Vector2(
+            transform.position.x - (speed * Time.deltaTime),
+            transform.position.y
+        );
 
         transform.RotateAround(transform.position, Vector3.forward, rotationSpeed * Time.deltaTime);
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.gameObject.GetComponent<GiveDamage>())
+        GiveDamage damage = collision.gameObject.GetComponent<GiveDamage>();
+
+        if (damage != null)
         {
             health -= 1;
-
-            health -= collision.gameObject.GetComponent<GiveDamage>().extraDamageToGive;
+            health -= damage.extraDamageToGive;
 
             Destroy(collision.gameObject);
         }
     }
+
+
 }
