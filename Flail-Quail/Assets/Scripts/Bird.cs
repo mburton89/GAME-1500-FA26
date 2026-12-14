@@ -10,14 +10,12 @@ public class Bird : MonoBehaviour
     public GameObject EggPrefab;
     Rigidbody2D rigidBody2D;
 
-    public TMP_Text numBullet;
-    int CurrentAmmo = 100;
-    int MaxAmmo = 100; //might not have this
+    public int playerTotalHeatlh;
 
-    private void Start()
-    {
-        UpdateAmmoUI();
-    }
+    public HealthBar playerHealthBar;
+
+    public int TotalHeatlh;
+
     private void Awake()
     {
         rigidBody2D = GetComponent<Rigidbody2D>();
@@ -30,52 +28,33 @@ public class Bird : MonoBehaviour
         {
             Jump();
         }
-
-        //only shoot if i have at least 1 bullet
-        if (Input.GetMouseButtonDown(1) && CurrentAmmo > 0)
-        {
-            spawnEgg();
-            CurrentAmmo--;
-            UpdateAmmoUI();
-        }
-
     }
 
-    //TELLS YOU HOW MANY BULLETS YOU HAVE
-
-    void UpdateAmmoUI()
+    private void OnCollisionEnter2D(Collision2D collision)
     {
-        if (numBullet != null)
-        {
-            numBullet.text = "Ammo: " + CurrentAmmo;
-        }
+        //HandleTakingDamage(1);
+        hurtSound.Play();
+        Lose();
     }
 
-    //ADDS AMMO
-    public void AddAmmo(int amount)
-    {
-        CurrentAmmo += amount;
-
-        //max ammo?
-        if (CurrentAmmo < MaxAmmo)
-        {
-            CurrentAmmo = MaxAmmo;
-        }
-        UpdateAmmoUI();
-    }
 
     void spawnEgg()
     {
         Instantiate(EggPrefab, transform.position, Quaternion.identity);
     }
 
-
-
-    private void OnCollisionEnter2D(Collision2D collision)
+    public void HandleTakingDamage(int DamageToTake)
     {
-        Lose();
-    }
+        playerTotalHeatlh -= DamageToTake;
+        Debug.Log("health " + playerTotalHeatlh);
+        if (playerTotalHeatlh <= 0)
+        {
+            Lose();
+        }
 
+        playerHealthBar.TakeDamage(DamageToTake);
+
+    }
 
     void Jump()
     {
@@ -88,5 +67,7 @@ public class Bird : MonoBehaviour
     {
         hurtSound.Play();
         GameManager.Instance.GameOver();
+
     }
+
 }

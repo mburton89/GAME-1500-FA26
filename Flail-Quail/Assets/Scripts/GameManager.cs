@@ -12,6 +12,8 @@ public class GameManager : MonoBehaviour
 
     public GameObject gameOverMenuOverlay;
 
+    public TextMeshProUGUI gameOverText;
+
     private void Awake()
     {
         Instance = this;
@@ -26,7 +28,7 @@ public class GameManager : MonoBehaviour
     }
 
     public void GameOver()
-    { 
+    {
         gameOverMenuOverlay.SetActive(true);
         //TODO Check for new high score
 
@@ -38,16 +40,23 @@ public class GameManager : MonoBehaviour
             PlayerPrefs.SetInt("BestScore", score);
             bestScoreText.SetText("New Best Score: " + PlayerPrefs.GetInt("BestScore", 0));
         }
-        else 
+        else
         {
             bestScoreText.SetText("Best Score: " + PlayerPrefs.GetInt("BestScore", 0));
         }
 
         Time.timeScale = 0;
-    } 
+    }
 
     public void Restart()
     {
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+    }
+
+    public void HandleWin()
+    {
+        gameOverMenuOverlay.SetActive(true);
+        Time.timeScale = 0;
+        gameOverText.text = "You Defeated Pizza Joe!";
     }
 }
