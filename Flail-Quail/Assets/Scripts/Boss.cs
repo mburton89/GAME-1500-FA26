@@ -33,6 +33,7 @@ public class Boss : MonoBehaviour
         {
             Debug.Log("Boss Dead");
             Destroy(gameObject);
+            GameManager.Instance.HandleWin();
         }
 
         bossHealthBar.TakeDamage(DamageToTake);

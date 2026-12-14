@@ -1,6 +1,7 @@
 
 using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class BirdWeaponHandler : MonoBehaviour
 {
@@ -22,6 +23,14 @@ public class BirdWeaponHandler : MonoBehaviour
 
     private float powerUpEndTime;
     private float NextFireTime;
+
+    public Image ammoIconImage;
+
+    public Sprite normalAmmoSprite;
+    public Sprite machineGunAmmoSprite;
+    public Sprite cattailAmmoSprite;
+    public Sprite eggSpreadshotAmmoSprite;
+    public Sprite breadAmmoSprite;
 
     public enum AmmoType
     {
@@ -202,7 +211,7 @@ public class BirdWeaponHandler : MonoBehaviour
             transform
         );
 
-        Destroy(newCattail, 1f);
+        Destroy(newCattail, 0.75f);
     }
 
     void SpawnBread()
@@ -221,15 +230,45 @@ public class BirdWeaponHandler : MonoBehaviour
         Instantiate(normalBullet, transform.position, Quaternion.identity);
     }
 
+    void UpdateAmmoIcon()
+    {
+        if (ammoIconImage == null)
+            return;
+
+        switch (activeAmmoType)
+        {
+            case AmmoType.Normal:
+                ammoIconImage.sprite = normalAmmoSprite;
+                break;
+
+            case AmmoType.MachineGun:
+                ammoIconImage.sprite = machineGunAmmoSprite;
+                break;
+
+            case AmmoType.CatTail:
+                ammoIconImage.sprite = cattailAmmoSprite;
+                break;
+
+            case AmmoType.EggSpreadShot:
+                ammoIconImage.sprite = eggSpreadshotAmmoSprite;
+                break;
+
+            case AmmoType.Bread:
+                ammoIconImage.sprite = breadAmmoSprite;
+                break;
+        }
+    }
+
     void UpdateAmmoUI()
     {
+        UpdateAmmoIcon();
+
         if (numBullet == null)
             return;
 
         if (activeAmmoType != AmmoType.Normal)
         {
             float timeLeft = Mathf.Max(0, powerUpEndTime - Time.time);
-
             numBullet.text = activeAmmoType + ": " + timeLeft.ToString("F1") + "s";
         }
         else

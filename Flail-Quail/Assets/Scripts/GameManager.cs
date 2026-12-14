@@ -12,6 +12,8 @@ public class GameManager : MonoBehaviour
 
     public GameObject gameOverMenuOverlay;
 
+    public TextMeshProUGUI gameOverText;
+
     private void Awake()
     {
         Instance = this;
@@ -49,5 +51,12 @@ public class GameManager : MonoBehaviour
     public void Restart()
     {
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+    }
+
+    public void HandleWin()
+    {
+        gameOverMenuOverlay.SetActive(true);
+        Time.timeScale = 0;
+        gameOverText.text = "You Defeated Pizza Joe!";
     }
 }

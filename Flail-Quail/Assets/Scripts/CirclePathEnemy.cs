@@ -3,7 +3,7 @@ using static UnityEngine.GraphicsBuffer;
 
 public class CirclePathEnemy : MonoBehaviour
 {
-    public int health = 1;
+    public int health = 15;
     public float speed = 5;
     public float rotationSpeed = 50;
 
@@ -29,5 +29,17 @@ public class CirclePathEnemy : MonoBehaviour
         transform.position = new Vector2(transform.position.x - (speed * Time.deltaTime), transform.position.y);
 
         transform.RotateAround(transform.position, Vector3.forward, rotationSpeed * Time.deltaTime);
+    }
+
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.gameObject.GetComponent<GiveDamage>())
+        {
+            health -= 1;
+
+            health -= collision.gameObject.GetComponent<GiveDamage>().extraDamageToGive;
+
+            Destroy(collision.gameObject);
+        }
     }
 }

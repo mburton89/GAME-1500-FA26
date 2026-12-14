@@ -15,9 +15,9 @@ public class EggsPowerUp : MonoBehaviour
     }
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.gameObject == GameObject.Find("Bird"))
-        {
-            GameObject.Find("Eggs Spawner").GetComponent<EggsSpawner>().on = true;
-        }
+        //if (collision.gameObject == GameObject.Find("Bird"))
+        //{
+        //    GameObject.Find("Eggs Spawner").GetComponent<EggsSpawner>().on = true;
+        //}
     }
 }

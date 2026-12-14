@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class PizzaEnemy : MonoBehaviour
 {
-    public int health = 1;
+    public int health = 10;
     public float speed = 5;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
