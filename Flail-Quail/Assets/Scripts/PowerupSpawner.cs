@@ -30,7 +30,7 @@ public class PowerupSpawner : MonoBehaviour
         int rand = Random.Range(0, powerupPrefabs.Count);
 
         GameObject newPipe = Instantiate(powerupPrefabs[rand]);
-        float newRandomHeight = Random.Range(-randomHeight, randomHeight);
+        float newRandomHeight = Random.Range(-2, 3);
         newPipe.transform.position = transform.position + new Vector3(0, newRandomHeight, 0);
         Destroy(newPipe, 12);
     }

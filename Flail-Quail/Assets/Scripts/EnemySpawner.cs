@@ -27,7 +27,7 @@ public class EnemySpawner : MonoBehaviour
 
     void SpawnEnemy()
     {
-        float randomHeight = Random.Range(-5f, 5f);
+        float randomHeight = Random.Range(-2f, 4f);
         float randomEnemySelector = Random.Range(0, 1f);
         if (randomEnemySelector <= .5f)
         {
