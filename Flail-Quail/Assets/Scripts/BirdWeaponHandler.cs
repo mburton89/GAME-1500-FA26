@@ -150,7 +150,7 @@ public class BirdWeaponHandler : MonoBehaviour
                 if (CurrentAmmo > 0)
                 {
                     spawnEgg();
-                    CurrentAmmo--;
+                  
                 }
                 break;
 
