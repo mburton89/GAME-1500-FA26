@@ -71,7 +71,7 @@ public class BirdWeaponHandler : MonoBehaviour
         }
 
         // Machine gun continuous firing
-        if (activeAmmoType == AmmoType.MachineGun && Input.GetMouseButton(1))
+        if (activeAmmoType == AmmoType.MachineGun && (Input.GetMouseButton(1) || Input.GetKey(KeyCode.Space)))
         {
             ShootMachineGun();
         }
