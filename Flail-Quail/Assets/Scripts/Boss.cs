@@ -40,6 +40,7 @@ public class Boss : MonoBehaviour
         
     }
 
+
     public void HandleTakingDamage(int DamageToTake)
     {
         int randomNumber = Random.Range(0, 4);
