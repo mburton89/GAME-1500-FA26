@@ -1728,6 +1728,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Boss
   TotalHeatlh: 300
   bossHealthBar: {fileID: 1370915630}
+  hurtSound1: {fileID: 1393101796}
+  hurtSound2: {fileID: 863831664}
+  hurtSound3: {fileID: 1712226572}
+  hurtSound4: {fileID: 2115442087}
+  soundTimer: 0
 --- !u!1 &744173042
 GameObject:
   m_ObjectHideFlags: 0
@@ -2030,6 +2035,11 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: -20, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!1 &863831664 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4774149464314563141, guid: 0fc68611b5db92248a01bd1a7e23241c, type: 3}
+  m_PrefabInstance: {fileID: 514119135}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &874974831
 GameObject:
   m_ObjectHideFlags: 0
@@ -3393,6 +3403,11 @@ MonoBehaviour:
   m_OnValueChanged:
     m_PersistentCalls:
       m_Calls: []
+--- !u!1 &1393101796 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7172550645737422287, guid: 0fc68611b5db92248a01bd1a7e23241c, type: 3}
+  m_PrefabInstance: {fileID: 514119135}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1412045561
 GameObject:
   m_ObjectHideFlags: 0
@@ -4241,6 +4256,11 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!1 &1712226572 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1117679891207780473, guid: 0fc68611b5db92248a01bd1a7e23241c, type: 3}
+  m_PrefabInstance: {fileID: 514119135}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1856495827
 GameObject:
   m_ObjectHideFlags: 0
@@ -4897,6 +4917,11 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2099733153}
   m_CullTransparentMesh: 1
+--- !u!1 &2115442087 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4132538584207372585, guid: 0fc68611b5db92248a01bd1a7e23241c, type: 3}
+  m_PrefabInstance: {fileID: 514119135}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1106668459293390318
 PrefabInstance:
   m_ObjectHideFlags: 0
