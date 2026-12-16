@@ -16,6 +16,8 @@ public class Bird : MonoBehaviour
 
     public int TotalHeatlh;
 
+    public float maxYPosition;
+
     private void Awake()
     {
         rigidBody2D = GetComponent<Rigidbody2D>();
@@ -27,6 +29,12 @@ public class Bird : MonoBehaviour
         if (Input.GetMouseButtonDown(0))
         {
             Jump();
+        }
+
+        if (transform.position.y > maxYPosition)
+        {
+            rigidBody2D.linearVelocity = Vector2.zero;
+            transform.position = new Vector3(transform.position.x, maxYPosition, transform.position.z);
         }
     }
 

@@ -119,7 +119,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 34ff5c00248e4f84cacf326f53b963cb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GiveDamage
-  extraDamageToGive: 3
+  extraDamageToGive: 1
 --- !u!50 &4047248820580326993
 Rigidbody2D:
   serializedVersion: 5

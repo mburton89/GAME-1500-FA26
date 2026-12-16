@@ -211,7 +211,7 @@ public class BirdWeaponHandler : MonoBehaviour
             transform
         );
 
-        Destroy(newCattail, 0.75f);
+        Destroy(newCattail, 0.1f);
     }
 
     void SpawnBread()
