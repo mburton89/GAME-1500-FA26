@@ -77,20 +77,20 @@ public class BirdWeaponHandler : MonoBehaviour
         }
 
         // TESTING WEAPONS
-        if (Input.GetKeyDown(KeyCode.Alpha1))
-            ActivatePowerUp(AmmoType.Normal);
+        //if (Input.GetKeyDown(KeyCode.Alpha1))
+        //    ActivatePowerUp(AmmoType.Normal);
 
-        if (Input.GetKeyDown(KeyCode.Alpha2))
-            ActivatePowerUp(AmmoType.MachineGun);
+        //if (Input.GetKeyDown(KeyCode.Alpha2))
+        //    ActivatePowerUp(AmmoType.MachineGun);
 
-        if (Input.GetKeyDown(KeyCode.Alpha3))
-            ActivatePowerUp(AmmoType.EggSpreadShot);
+        //if (Input.GetKeyDown(KeyCode.Alpha3))
+        //    ActivatePowerUp(AmmoType.EggSpreadShot);
 
-        if (Input.GetKeyDown(KeyCode.Alpha4))
-            ActivatePowerUp(AmmoType.Bread);
+        //if (Input.GetKeyDown(KeyCode.Alpha4))
+        //    ActivatePowerUp(AmmoType.Bread);
 
-        if (Input.GetKeyDown(KeyCode.Alpha5))
-            ActivatePowerUp(AmmoType.CatTail);
+        //if (Input.GetKeyDown(KeyCode.Alpha5))
+        //    ActivatePowerUp(AmmoType.CatTail);
     }
 
     // Activate a power-up
@@ -150,7 +150,6 @@ public class BirdWeaponHandler : MonoBehaviour
                 if (CurrentAmmo > 0)
                 {
                     spawnEgg();
-                    CurrentAmmo--;
                 }
                 break;
 
